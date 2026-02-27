@@ -1,0 +1,23 @@
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.pyc
+*.py[cod]
+*$py.class
+.faiss
+*.index
+
+# Virtual environments
+venv/
+env/
+ENV/
+.env
+
+# Streamlit config (optional depending on if it contains secrets)
+# .streamlit/
+
+# IDEs
+.vscode/
+.idea/
+
+# macOS
+.DS_Store
